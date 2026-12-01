@@ -16,4 +16,4 @@ jobs:
       - name: "building image" 
         run: docker build -t ${{secrets.DOCKER_USERNAME}}/Sec .
       - name: "push to docker hub"
-        run: docker push ${{secrets.DOCKER_USERNAME}}/Sec 
+        run: docker push ${{secrets.DOCKER_USERNAME}}/SeC

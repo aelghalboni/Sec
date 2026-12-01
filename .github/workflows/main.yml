@@ -1,21 +1,15 @@
-
-on :
+on:
   push:
     branches:
-     -master
-
-
-
-
+      - master
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      -name: "printing path"
-      run: pwd
-      -name: "printing name"
-      run: echo bdoii
-      
+      - name: "printing path"
+        run: pwd
 
+      - name: "printing name"
+        run: echo bdoii

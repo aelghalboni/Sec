@@ -14,5 +14,5 @@ jobs:
         run: echo "${{ secrets.DOCKER_TOKEN }}" | docker login -u "${{ secrets.DOCKER_USERNAME }}" --password-stdin
 
       - name: "building image" 
-        run: docker build -t aelghalboni/os:latest .
+        run: docker build -t aelg7alboni/os:latest .
   
